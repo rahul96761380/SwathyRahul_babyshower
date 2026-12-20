@@ -188,6 +188,14 @@ main:has(#event:not([hidden])) figure{height:40dvh;width:44dvh}
 figure{margin-left:env(safe-area-inset-left)}
 #page{padding-right:max(4vmin,env(safe-area-inset-right))}
 }
+@media(max-height:660px) and (orientation:portrait){
+main:has(article:last-child:not([hidden])) figure{height:41dvh;width:min(100vw,46dvh)}
+article:last-child h1{font-size:clamp(25px,9cqw,36px);margin:6px 0}
+#details{min-height:32px;margin:0}
+}
+@media(max-height:610px) and (orientation:landscape){
+#event small:before,article:last-child small:before{display:none}
+}
 </style>
 </head>
 <body>
